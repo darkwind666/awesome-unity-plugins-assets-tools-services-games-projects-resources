@@ -47,3 +47,7 @@
 [Space Beaver](https://github.com/darkwind666/BeaverAndFairies) (ios, android) It is endless arcade game on unity engine. Game based on swipes and taps control. Use TSTableView, Appodeal, Fabric, Firebase, Vkontakte, Facebook.
 
 [Beaver Time](https://github.com/darkwind666/BeaverTetris) (ios, android, windows phone, desktop) It is tetris based game. Game has levels and bosses.
+
+## Companion Resources (Fan-Maintained Pages)
+
+- [Meccha Chameleon Atlas (Fan-Intro Page)](https://zlc000190.github.io/meccha-chameleon-atlas-pages/) — Fan-maintained companion intro page for the paint-based hide-and-seek game Meccha Chameleon. The full community-maintained atlas lives at https://mecchachameleon.art/. Unofficial, not affiliated with the developer.
