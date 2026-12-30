@@ -11,6 +11,7 @@
 # Localization
 
 [SmartLocalization](https://github.com/NiklasBorglund/Smart-Localization-2) Good plugin for localization. You can easily localize the text. It's easy to use with Label - just add a new component to the text and specify the key identifier. Unfortunately, in March 2017, the author stopped development. Plugin now available on free access on github. I used it in two of my games, there were no complaints.
+[Unity Text Extractor](https://unitytextextractor.tech/) Windows tool that scans a Unity project (scripts, prefabs, scenes, assets, existing localization tables) and exports all player-visible text to CSV for translation, then imports it back via Unity Localization or I2 Localization. Freemium, runs locally.
 
 # Leaderboards
 
